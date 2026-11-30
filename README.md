@@ -264,7 +264,8 @@ int main(int argc, char **argv)
 ```
 
 ## OUTPUT:
-<img width="1817" height="675" alt="image" src="https://github.com/user-attachments/assets/37b7103f-9a5f-43cb-9b67-89434fd2bb7e" />
+<img width="1306" height="525" alt="image" src="https://github.com/user-attachments/assets/e45d1b7d-d92e-4aae-8959-1d51fa9c9fed" />
+
 
 
 ## RESULT:
